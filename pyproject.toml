@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "quantumarmor-layer"
-version = "0.7.1"
-description = "Hybrid Quantum-Proof Layer for Bitcoin — by Vexlore (v0.7.1: remaining_percent, status helpers, commitment helpers, better CLI, integration docs)"
+version = "0.8.0"
+description = "Hybrid Quantum-Proof Layer for Bitcoin — by Vexlore (v0.8.0: next-level hybrid optimizations, rotation helpers, enhanced status)"
 readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}
