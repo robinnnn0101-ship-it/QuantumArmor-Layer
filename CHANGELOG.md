@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.8.0] - 2026-12-20
+
+### Added
+- Next-level hybrid path optimizations
+- Enhanced rotation and remaining helpers
+- Improved status reporting for quantum readiness
+- New docs for upgrade path
+- Contribution markers for tracking
+- Version bump to 0.8.0
+
+### Changed
+- Package version and description
+- README status and what's new section
+
 ## [0.7.1] - 2026-11-11
 
 ### Added
