@@ -1,0 +1,1 @@
+commitment format polish - format_commitment optimized for on-chain OP_RETURN
