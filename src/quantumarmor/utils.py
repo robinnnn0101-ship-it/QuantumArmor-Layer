@@ -45,7 +45,6 @@ def format_commitment(commit: bytes) -> str:
 
 def constant_time_note() -> str:
     return "Educational: comparisons and hashing are not constant-time. See SIDECHANNEL.md."
-t constant-time. See SIDECHANNEL.md."
 
 
 def short_commitment(commit: bytes, length: int = 8) -> str:
