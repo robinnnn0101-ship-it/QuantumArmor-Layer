@@ -1,0 +1,1 @@
+CLI quantum readiness output improved in v0.8.0
