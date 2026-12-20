@@ -1,6 +1,6 @@
-# Status — v0.6.0
+# Status — v0.8.0
 
-**Released**: 2026-11-07
+**Updated**: 2026-12-20
 
 ### Core
 - HybridKeyManager with Lamport / Merkle / WOTS
@@ -19,3 +19,8 @@
 - ARCHITECTURE, SECURITY, FAQ, ROADMAP, COMPARISON, INTEGRATION, API, PERFORMANCE, CONTRIBUTING
 
 Educational reference. Armor up.
+### v0.8.0
+- Package version 0.8.0
+- README status and CHANGELOG updated for v0.8.0
+- `short_commitment()` helper for compact commitment fingerprints
+- Release notes in docs/V0.8.0.md
