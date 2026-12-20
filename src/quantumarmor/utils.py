@@ -1,6 +1,7 @@
 """
 Cryptographic helpers
 v0.7.1+: hex and commitment formatting
+v0.8.0+: short commitment fingerprint
 """
 
 import hashlib
@@ -44,3 +45,13 @@ def format_commitment(commit: bytes) -> str:
 
 def constant_time_note() -> str:
     return "Educational: comparisons and hashing are not constant-time. See SIDECHANNEL.md."
+t constant-time. See SIDECHANNEL.md."
+
+
+def short_commitment(commit: bytes, length: int = 8) -> str:
+    """Return a short hex prefix of a 32-byte commitment for logs and status lines (v0.8.0)."""
+    if len(commit) != 32:
+        raise ValueError("Commitment must be 32 bytes")
+    if length < 1 or length > 64:
+        raise ValueError("length must be between 1 and 64 hex characters")
+    return commit.hex()[:length]
