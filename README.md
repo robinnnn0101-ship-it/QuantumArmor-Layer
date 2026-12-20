@@ -59,7 +59,7 @@ python -m pytest tests/ -q
 # or
 make test
 
-# CLI (v0.7.1+)
+# CLI (v0.8.0+)
 quantumarmor generate --mode merkle --leaves 32
 # prints commitment, remaining, status
 quantumarmor sign --message "armor up" --hybrid
@@ -67,22 +67,21 @@ quantumarmor sign --message "armor up" --hybrid
 
 ### Status
 
-- Educational + research-grade reference implementation (v0.7.1)
+- Educational + research-grade reference implementation (v0.8.0)
 - Pure Python, minimal external crypto dependency (`ecdsa`)
 - Designed so wallets, L2s, and custodians can integrate or harden it
 - Not production-hardened (no constant-time guarantees, no side-channel protection) — see SECURITY.md and SIDECHANNEL.md
 
 See [CHANGELOG.md](CHANGELOG.md) and [docs/](docs/) for details.
 
-### What’s new in v0.7.1
+### What’s new in v0.8.0
 
-- commitment_bytes() and pretty_public() helpers
-- remaining count, remaining_percent(), used_estimate, sign_count() in public export
-- get_status() summary
-- CLI prints commitment + remaining + status
-- BITCOIN_INTEGRATION.md and SPHINCS_SKETCH.md
-- Edge case tests and format_commitment()
-- Improved WOTS, Merkle validation, persistence sketches (from 0.7.0)
+- Next-level hybrid optimizations and rotation helpers
+- Enhanced commitment formatting and status reporting
+- Improved CLI output for quantum path readiness
+- Additional docs on next-level integrations
+- Marker series for contribution tracking
+- Version bump to 0.8.0
 
 ### Inspiration
 
