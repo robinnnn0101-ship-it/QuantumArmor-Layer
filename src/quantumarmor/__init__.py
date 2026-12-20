@@ -1,6 +1,6 @@
 """QuantumArmor-Layer — Hybrid Quantum-Proof Layer for Bitcoin"""
 
-__version__ = "0.7.1"
+__version__ = "0.8.0"
 
 from .hybrid import HybridKeyManager, HybridPublicKey
 from .lamport import LamportKeyPair, MerkleLamportKeyPair
